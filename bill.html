@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Parking Bill</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Parking Bill</h2>
+
+    <p><strong>Slot Number:</strong> <span id="slot"></span></p>
+    <p><strong>Duration:</strong> <span id="duration"></span> hour(s)</p>
+    <p><strong>Rate:</strong> ₹50 per hour</p>
+    <p><strong>Total Bill:</strong> ₹<span id="bill"></span></p>
+
+    <button onclick="goHome()">Home</button>
+</div>
+
+<script>
+    document.getElementById("slot").innerText =
+        localStorage.getItem("slot");
+
+    document.getElementById("duration").innerText =
+        localStorage.getItem("duration");
+
+    document.getElementById("bill").innerText =
+        localStorage.getItem("bill");
+
+    function goHome() {
+        window.location.href = "index.html";
+    }
+</script>
+
+</body>
+</html>

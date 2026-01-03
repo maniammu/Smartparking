@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Parking - Slots</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Select Parking Slot</h2>
+
+    <!-- Slot Preview -->
+    <div id="slots" class="slots"></div>
+
+    <label>Select Duration (Hours)</label>
+    <select id="duration">
+        <option value="1">1 Hour</option>
+        <option value="2">2 Hours</option>
+        <option value="3">3 Hours</option>
+        <option value="4">4 Hours</option>
+        <option value="12">12 Hours</option>
+        <option value="24">24 Hours</option>
+        
+
+    </select>
+
+    <button onclick="bookSlot()">Book Slot</button>
+</div>
+
+<script src="js/parking.js"></script>
+</body>
+</html>
